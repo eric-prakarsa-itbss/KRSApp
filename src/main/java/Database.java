@@ -129,4 +129,8 @@ public class Database {
         
         return null;
     }
+    
+    public void iseng(){
+        System.err.println('Iseng Saja, Jangan Diikuti')
+    }
 }
